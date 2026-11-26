@@ -1,9 +1,9 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2-internal",
-  "apkSha256": "89B9C783AB169926EF52B220E8536FCCBA6A64F343F5198E1AA7BB8174F828E3",
-  "apkUrl": "https://raw.githubusercontent.com/wmarcs-design/DuoFin-Releases/main/DuoFin-1.0.2-internal.apk",
-  "signatureBase64": "L3kYcZmRGl8kJqjT5Dn2rfmYrG5BxXbGberp0/p1s3I7kwNr706YeGhiwbpnDjsXss37s82ZxcLk7qoRV6OZ85VXON4YkuCNfvBwoCvV/deQ05sGZbP9FUkj2JKIkpBWWZrGqk+tzjwWTE2n2ZE05ackoluihIMre5qVMyXLbypBaqErMIWdKDmVW1JJobnLBKZNfn4J2iF16ocFOlGeYAPw1Altgfint9Xen1KcYwmD90bTJ7mYGBBc9A/EvCGwyrKrmCR6ilZqq0o3apD92CgoDCdzTxu5F/SLOOS6nHPBx3Ta9VXFCEE/rxGFIa71swAhZ+2qevJMh6Gil5z88WM7C8DM38QpRPHK5t/MopLufdQCzEVeeNIl3NCpp2jpWewAXfyjrw1EkSAa67vr+zFHezRyrN/wTGvM++vb1cl0sJW0WuFaZZhUH3f2IbPgSerzudjlyjKKPTglpY1QrVHBqjZ3M1DBs0ooQz2QiO6ubZtXBhmkUtSrL+bb7nU0+nIJe9w6HqbmU+PYoShfEqJDoFnFz4Tga+kiuv6GIIV4QEsdJmgSNIhYnodpn+a4mqIrXtDRuuKYav61wF+loQWaHHnRK6ukC46qwiGQWoT9uEfHtHe8qIGeIPRJAPTK2SScGdjwPIQxIj+4e/zaGH6EaA04w/HzeEFkB+6P9hA=",
+  "versionCode": 4,
+  "versionName": "1.0.3-internal",
+  "apkSha256": "C30362065AC7E42A6425CD1BA8332E6288BFC35B6E7A2164BCCA150795EB6FE7",
+  "apkUrl": "https://raw.githubusercontent.com/wmarcs-design/DuoFin-Releases/main/DuoFin-1.0.3-internal.apk",
+  "signatureBase64": "tlOxM+ZVbrkAG/nXOsFlsfSzJY0q8bhOa612sfuEKzkgdEdZnI8OBh3rjvIEubWWverCwZ8gP2gvuMFK6fWfQ73VBVmQ6BowvPq254bxpiw7PSCunRue0LKksYhI/PTnlFDP0Y9nroeBXOZhURlctrCcIjdnKf5QOZgTi9npDw0agionhZHX+yMkh9cP+KDkBi4inuYZU65gbnyP2wWu6yEDNFARUFG9yh6FZTAAntwf1lxEF/kivoEVXHxyTXtX6KDKl3PTWeVEdEbzXnLVka6BSuwG3xOkyLCnpdnYRimeV3wUBqniGXagduG/Q/K/Alj2hVuJ6sNpYugXxoDTUhBnc9h6geCLLo+1IF/B0ThXXbtsAGc+xmVlSu5NMUz2n4JC3HwYzDhI1U9TJSh7WmhM/5JeEOajpRfn6jmH4yoSfJkdUY6FgQ9qGx1IfHIMqTDncduaF/hZ1/a0DF0NL62XrHUxZzkCBg1httIp2Ku+Iyn42d7hvwP48ZwOuiICDyBA9XzQSiANN/+89JIlwX+Iu/kowxe2WKeAFbjE9Q9HMLKKXYzN0JM42a2KSivJEyZlQpGiY1qsbLXAUsk4+N+2maEuxTH6oAL9bXw3jVRIoIUoYUEYhLFXW/XxyfmMNkhCui4dl70kpZKkOIgGlVhRKCU78sAuVYmHOfPkrKA=",
   "minSupportedVersionCode": 1,
-  "changelog": "Visual clean atualizado: fundos claros para menus e configurações, cards e botões com cantos levemente arredondados e contraste mais confortável."
+  "changelog": "O catálogo visual agora é interno: bancos e cartões aparecem como seletores nos formulários de cadastro, sem ocupar espaço no menu. Menus e configurações permanecem clean, com fundo claro e cards/botões suavemente arredondados."
 }
