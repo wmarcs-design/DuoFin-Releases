@@ -1,9 +1,9 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1-internal",
-  "apkSha256": "EBA5B8093498DBBF319B6E28FDB8740CAFE4B4A534CBA3359407E7CA70635ECB",
-  "apkUrl": "https://raw.githubusercontent.com/wmarcs-design/DuoFin-Releases/main/DuoFin-1.0.1-internal.apk",
-  "signatureBase64": "R4Af5SJovhz3vISH/DUEIvx8C7n8z6YZPWMu1YVv7rYvRilihlkuQe3jFeX9bA6/P1uEBf4jR7pQg+w7QeHBWjF9FrVqcZzoLpFC/HwlCAn9gJnStbEw9UJGpAA0aUezLVFtpIdvtLiXeQeibmjXtvflxbRnam8Bd+AvMt8utOcEjg9FxROipSQsj0ttQgS4aYFobJL0p4stTwBymEGRUp7UB6Tx79MLJcm1s6uSmqBVONQNtDLaxhm+3MUCckDvgGHJ6wjXa51PoF8/r30EdcuAwde5F0mNPnwgTYpUOuKU/TxEg91Dn4DTPx1gKKEdcFvsfpdqWr9G1vWzXGUv2y9LBp4J6E4Bsp+zRbJTHnW6wQAwbph8/gaLaPY73hdy9JH5ZNpE+NdKslF4xWgyrtyw08eTlphqPjgyYpz4hBy3fvLtJRD+GkfM5+hKFW2Ht0n+xYBk5ZJsMvWsIQqY3hovqHmzlZUTiRZUr/B70uyWCLdCG65gxJzc5/K/Cyyf4z/hwJesd2iRpD6Q60lKxRrXZ0DLq0DRXcGjdbWHI2PIX9Rfk11ch9jJJRF+wM9k6Dl9oBk3Y5L25cXBvDr8ERwSS0/RaxE6CPEKXNQoNS2t/jENTEOHLoYSlrpnBnb0mXtISx5su6s/jSbLlGxRASMoLtpkTEiwuXWO4Iipmpg=",
+  "versionCode": 3,
+  "versionName": "1.0.2-internal",
+  "apkSha256": "89B9C783AB169926EF52B220E8536FCCBA6A64F343F5198E1AA7BB8174F828E3",
+  "apkUrl": "https://raw.githubusercontent.com/wmarcs-design/DuoFin-Releases/main/DuoFin-1.0.2-internal.apk",
+  "signatureBase64": "L3kYcZmRGl8kJqjT5Dn2rfmYrG5BxXbGberp0/p1s3I7kwNr706YeGhiwbpnDjsXss37s82ZxcLk7qoRV6OZ85VXON4YkuCNfvBwoCvV/deQ05sGZbP9FUkj2JKIkpBWWZrGqk+tzjwWTE2n2ZE05ackoluihIMre5qVMyXLbypBaqErMIWdKDmVW1JJobnLBKZNfn4J2iF16ocFOlGeYAPw1Altgfint9Xen1KcYwmD90bTJ7mYGBBc9A/EvCGwyrKrmCR6ilZqq0o3apD92CgoDCdzTxu5F/SLOOS6nHPBx3Ta9VXFCEE/rxGFIa71swAhZ+2qevJMh6Gil5z88WM7C8DM38QpRPHK5t/MopLufdQCzEVeeNIl3NCpp2jpWewAXfyjrw1EkSAa67vr+zFHezRyrN/wTGvM++vb1cl0sJW0WuFaZZhUH3f2IbPgSerzudjlyjKKPTglpY1QrVHBqjZ3M1DBs0ooQz2QiO6ubZtXBhmkUtSrL+bb7nU0+nIJe9w6HqbmU+PYoShfEqJDoFnFz4Tga+kiuv6GIIV4QEsdJmgSNIhYnodpn+a4mqIrXtDRuuKYav61wF+loQWaHHnRK6ukC46qwiGQWoT9uEfHtHe8qIGeIPRJAPTK2SScGdjwPIQxIj+4e/zaGH6EaA04w/HzeEFkB+6P9hA=",
   "minSupportedVersionCode": 1,
-  "changelog": "Canal público de atualizações do DuoFin, verificação automática no início do app e aviso de nova versão."
+  "changelog": "Visual clean atualizado: fundos claros para menus e configurações, cards e botões com cantos levemente arredondados e contraste mais confortável."
 }
