@@ -1,9 +1,9 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3-internal",
-  "apkSha256": "C30362065AC7E42A6425CD1BA8332E6288BFC35B6E7A2164BCCA150795EB6FE7",
-  "apkUrl": "https://raw.githubusercontent.com/wmarcs-design/DuoFin-Releases/main/DuoFin-1.0.3-internal.apk",
-  "signatureBase64": "tlOxM+ZVbrkAG/nXOsFlsfSzJY0q8bhOa612sfuEKzkgdEdZnI8OBh3rjvIEubWWverCwZ8gP2gvuMFK6fWfQ73VBVmQ6BowvPq254bxpiw7PSCunRue0LKksYhI/PTnlFDP0Y9nroeBXOZhURlctrCcIjdnKf5QOZgTi9npDw0agionhZHX+yMkh9cP+KDkBi4inuYZU65gbnyP2wWu6yEDNFARUFG9yh6FZTAAntwf1lxEF/kivoEVXHxyTXtX6KDKl3PTWeVEdEbzXnLVka6BSuwG3xOkyLCnpdnYRimeV3wUBqniGXagduG/Q/K/Alj2hVuJ6sNpYugXxoDTUhBnc9h6geCLLo+1IF/B0ThXXbtsAGc+xmVlSu5NMUz2n4JC3HwYzDhI1U9TJSh7WmhM/5JeEOajpRfn6jmH4yoSfJkdUY6FgQ9qGx1IfHIMqTDncduaF/hZ1/a0DF0NL62XrHUxZzkCBg1httIp2Ku+Iyn42d7hvwP48ZwOuiICDyBA9XzQSiANN/+89JIlwX+Iu/kowxe2WKeAFbjE9Q9HMLKKXYzN0JM42a2KSivJEyZlQpGiY1qsbLXAUsk4+N+2maEuxTH6oAL9bXw3jVRIoIUoYUEYhLFXW/XxyfmMNkhCui4dl70kpZKkOIgGlVhRKCU78sAuVYmHOfPkrKA=",
+  "versionCode": 5,
+  "versionName": "1.0.4-internal",
+  "apkSha256": "C969B2DB7C38B9045FAFA59F4A1F82C9FE042656B33C03DCBDD61F78A7D34DEF",
+  "apkUrl": "https://raw.githubusercontent.com/wmarcs-design/DuoFin-Releases/main/DuoFin-1.0.4-internal.apk",
+  "signatureBase64": "SurxTzcpBq1V00vi40/uRXmwzcvnx8tatvqSxTlu6uDwLVan3qJ7zFrvqwpE2FAjdkw78efiWXWuCcAi+zse8W1HmtU4p926QbR7xXyZ8J5n7K3lq1hG+YNo4Q7IG/Ka1mLgTDjAqKhotDNWCysIc+0UpCS8kGh1MNVGF/OuYoeAzdpt7+GSzoNpBuQPiRwDvIdfBqPlR01OvrnUlnFHVCUr5L4P8lvLt8kSaFH1QgHEAhvXBF5H3HiXVHl+DX+j+h49DDLy6I0kUK+EJTNtQzDF89iGWq9t1fBLEt4V3eBVT/5Nihfz3CgaYo2cwUM66f0cGbZvW91tKJd/at56VhO/NzlAljV68r1TxqEjvLGM1DQrp9gW4Ta6DOZOt8xX5ujEloyCtxdA9QAcCfKNAwgrDAyrQ50CDVhq1mBV85Rv9w2M5t/Jj3MzarEnUtmwBdiWhcyZVurqUnaVVBqQ5aff6oMqPaqhhz6gmvLAbEjs1IDmeyQwZxK8TqqufWQ2AdTaDHGQIYQV8rOQ5o1r5RlV8DN8GBcKHY5japIgTIQ28AaHWvOnYZ8RHIyBVHOOi1AWO1J2XTEWahz8yJv1jFtmu/bXWK2+mQ4u3bl/a1ImOUH2V7nqEbfOsBzVuMm8DsOntibrJbWSmBP7ARtEl+TJXBKBxViNgliYGUm/voU=",
   "minSupportedVersionCode": 1,
-  "changelog": "O catálogo visual agora é interno: bancos e cartões aparecem como seletores nos formulários de cadastro, sem ocupar espaço no menu. Menus e configurações permanecem clean, com fundo claro e cards/botões suavemente arredondados."
+  "changelog": "Corrige a validação das atualizações, evita cache antigo do canal e informa separadamente falhas de hash ou assinatura. Mantém o catálogo visual interno e a interface clean."
 }

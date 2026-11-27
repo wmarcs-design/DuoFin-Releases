@@ -1,0 +1,1 @@
+5|1.0.4-internal|C969B2DB7C38B9045FAFA59F4A1F82C9FE042656B33C03DCBDD61F78A7D34DEF|https://raw.githubusercontent.com/wmarcs-design/DuoFin-Releases/main/DuoFin-1.0.4-internal.apk|1
