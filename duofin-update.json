@@ -1,9 +1,9 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4-internal",
-  "apkSha256": "C969B2DB7C38B9045FAFA59F4A1F82C9FE042656B33C03DCBDD61F78A7D34DEF",
-  "apkUrl": "https://raw.githubusercontent.com/wmarcs-design/DuoFin-Releases/main/DuoFin-1.0.4-internal.apk",
-  "signatureBase64": "SurxTzcpBq1V00vi40/uRXmwzcvnx8tatvqSxTlu6uDwLVan3qJ7zFrvqwpE2FAjdkw78efiWXWuCcAi+zse8W1HmtU4p926QbR7xXyZ8J5n7K3lq1hG+YNo4Q7IG/Ka1mLgTDjAqKhotDNWCysIc+0UpCS8kGh1MNVGF/OuYoeAzdpt7+GSzoNpBuQPiRwDvIdfBqPlR01OvrnUlnFHVCUr5L4P8lvLt8kSaFH1QgHEAhvXBF5H3HiXVHl+DX+j+h49DDLy6I0kUK+EJTNtQzDF89iGWq9t1fBLEt4V3eBVT/5Nihfz3CgaYo2cwUM66f0cGbZvW91tKJd/at56VhO/NzlAljV68r1TxqEjvLGM1DQrp9gW4Ta6DOZOt8xX5ujEloyCtxdA9QAcCfKNAwgrDAyrQ50CDVhq1mBV85Rv9w2M5t/Jj3MzarEnUtmwBdiWhcyZVurqUnaVVBqQ5aff6oMqPaqhhz6gmvLAbEjs1IDmeyQwZxK8TqqufWQ2AdTaDHGQIYQV8rOQ5o1r5RlV8DN8GBcKHY5japIgTIQ28AaHWvOnYZ8RHIyBVHOOi1AWO1J2XTEWahz8yJv1jFtmu/bXWK2+mQ4u3bl/a1ImOUH2V7nqEbfOsBzVuMm8DsOntibrJbWSmBP7ARtEl+TJXBKBxViNgliYGUm/voU=",
+  "versionCode": 6,
+  "versionName": "1.0.5-internal",
+  "apkSha256": "6C76E50B85B749656CDAD81CC27E53567840FE35E230CA5094ED234231990694",
+  "apkUrl": "https://raw.githubusercontent.com/wmarcs-design/DuoFin-Releases/main/DuoFin-1.0.5-internal.apk",
+  "signatureBase64": "ZxfJkvPoB057pH2LnaynX5OFFo4rXGD8NS6Ex84cYDSJw/mgINOqedqh1EQ77jfev/M+CxMUzQX1b9ehfgU5D3luqCUmC8xAS84sSfsPpiqey1risuTCftP7NTfMoa0YV1TZ1kwK7mwwKbE/UZlJzJlMFbCGcLlX1X40x1nHDnA7XLl4yiuDIIzQ4QJBZ5KnjejGSqtbCzy/OLlTEVIklL53aTQxtQz/TuJcM+X6JKtx2jsLIDYRsaO6/MsSpI46XkZRJrV6MNE+cx5Ob32Nd8p9xf/iD2evquEauEd0oo9lXEPYL9pL6XLbzB2KiD+lYXJt79gx9HEzUGBq6Q9yu7GzuuioAKFWvXiBX3wVh/JY0k/2fKYR9Q9L+lUwkRNw/UM0slBG0mvfF6LFtJNNKtusw3w4xGpeazra+kMz2OMywAYvFZhaYWX2F0zuf7KRzwQ44KJVDJ2TiXeMqLs78fpm7KmqGsqs+1VhD65f2BAcKshPChS7TRe38eVOhsySyhTAHgUd1ThJH/5swLcWh9/j57EO7/ucbkWJyUr7FxucpuAvsT1wFAmsRb2fRF3s+yjfDqKelxiPdIYG7O8jWnPXXkc1+uzLqmJLltXC2pznQZOnEKPXyPPzATKFrLutWEddymiCnWMtyA66mq2W5WlDXj0wZVv0RFOARv+70lk=",
   "minSupportedVersionCode": 1,
-  "changelog": "Corrige a validação das atualizações, evita cache antigo do canal e informa separadamente falhas de hash ou assinatura. Mantém o catálogo visual interno e a interface clean."
+  "changelog": "Corrige o scroll das telas longas, respeita a área segura do Android, faz o botão voltar retornar à tela anterior, aplica cor automática aos cartões por banco e organiza o menu Mais em fluxo principal e ferramentas avançadas."
 }
